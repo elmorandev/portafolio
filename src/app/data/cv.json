@@ -1,0 +1,89 @@
+{
+  "secciones": [
+    { "id": "sobre", "titulo": "Sobre mí", "visible": true },
+    { "id": "experiencia", "titulo": "Experiencia", "visible": true },
+    { "id": "stack", "titulo": "Stack", "visible": true },
+    { "id": "proyectos", "titulo": "Proyectos", "visible": false },
+    { "id": "educacion", "titulo": "Formación", "visible": true },
+    { "id": "contacto", "titulo": "Contacto", "visible": true }
+  ],
+  "perfil": {
+    "nombre": "Joao Nevárez",
+    "cargo": "Desarrollador Backend .NET | Analista de Desarrollo",
+    "titular": "Desarrollo y mantengo servicios que mueven operaciones reales.",
+    "propuesta": "APIs, integraciones y aplicaciones web en .NET, con experiencia en banca, recaudación y apps móviles.",
+    "ubicacion": "Guayaquil, Ecuador",
+    "disponibilidad": "Disponible para trabajo híbrido o remoto",
+    "foto": "foto-perfil.webp",
+    "cv": "cv-joao-nevarez.pdf",
+    "sobreMi": [
+      "Soy ingeniero en sistemas computacionales, con más de 6 años de experiencia en software empresarial. Hoy trabajo en el sector bancario, donde mantengo, optimizo y despliego servicios en .NET.",
+      "Antes desarrollé APIs REST para recaudación y servicios transaccionales, y publiqué aplicaciones móviles corporativas en Google Play y App Store. Ese recorrido me permite seguir un problema de principio a fin: la consulta SQL, la API, el despliegue y la pantalla del usuario.",
+      "Mi fortaleza es la ejecución técnica: resolver incidencias críticas, dejar despliegues estables y colaborar de cerca con equipos multidisciplinarios."
+    ]
+  },
+  "experiencia": [
+    {
+      "periodo": "abr 2026 – actualidad",
+      "cargo": "Analista de Desarrollo",
+      "empresa": "Entidad financiera",
+      "logros": [
+        "Mantengo, optimizo y escalo servicios empresariales en .NET Framework, .NET y Web API.",
+        "Configuro entornos y despliego aplicaciones web en IIS, con foco en la estabilidad de producción.",
+        "Integro servicios backend transaccionales y aplico prácticas de desarrollo seguro.",
+        "Incorporo Angular e IBM i (AS/400) a mi trabajo dentro del ecosistema bancario."
+      ]
+    },
+    {
+      "periodo": "mar 2024 – mar 2026",
+      "cargo": "Analista de Desarrollo",
+      "empresa": "Red de Servicios Facilito S.A.",
+      "logros": [
+        "Desarrollé y mantuve APIs REST en ASP.NET Core para recaudación y servicios transaccionales.",
+        "Optimicé consultas de reportería financiera en SQL Server.",
+        "Diseñé reportes en Report Builder basados en procedimientos almacenados."
+      ]
+    },
+    {
+      "periodo": "mar 2021 – ago 2023",
+      "cargo": "Técnico Programador",
+      "empresa": "AquaSoft S.A.",
+      "logros": [
+        "Desarrollé apps móviles empresariales con Xamarin Forms para distintos modelos de negocio.",
+        "Cubrí el ciclo completo: desarrollo, pruebas y publicación en Google Play y App Store.",
+        "Di soporte y mejoré portales web."
+      ]
+    },
+    {
+      "periodo": "dic 2018 – ago 2020",
+      "cargo": "Técnico HelpDesk",
+      "empresa": "PanaceaSoft S.A.",
+      "logros": [
+        "Programé consultas en SQL Server y diseñé informes en SAP Crystal Reports.",
+        "Prototipé interfaces en Axure RP."
+      ]
+    }
+  ],
+  "stack": [
+    { "categoria": "Backend", "items": ["C#", ".NET Framework 4.5", ".NET Core 6.0", "ASP.NET Core", "Web API", "REST"] },
+    { "categoria": "Datos y reportes", "items": ["SQL Server", "Procedimientos almacenados", "Report Builder", "Crystal Reports"] },
+    { "categoria": "Infraestructura", "items": ["IIS 10.0", "Git"] },
+    { "categoria": "Móvil", "items": ["Xamarin Forms"] },
+    { "categoria": "Incorporando actualmente", "items": ["Angular", "IBM i (AS/400)"] }
+  ],
+  "proyectos": [],
+  "educacion": [
+    { "titulo": "Ingeniería en Sistemas Computacionales", "centro": "Universidad de Guayaquil", "fecha": "2024" }
+  ],
+  "idiomas": [
+    { "idioma": "Español", "nivel": "nativo" },
+    { "idioma": "Inglés", "nivel": "intermedio (lectura técnica, documentación y comunicación profesional)" }
+  ],
+  "contacto": {
+    "titular": "¿Buscas un desarrollador .NET para sistemas que no pueden fallar?",
+    "texto": "Estoy abierto a oportunidades híbridas en Guayaquil o remotas.",
+    "email": "nevarez.joao@gmail.com",
+    "linkedin": "https://linkedin.com/in/joao-nevarez/",
+    "github": "https://github.com/elmorandev"
+  }
+}

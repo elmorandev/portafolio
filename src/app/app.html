@@ -1,0 +1,27 @@
+<header>
+  <div class="bar">
+    <a class="brand" href="#inicio">{{ nombre }}</a>
+    <nav aria-label="Secciones">
+      @for (s of secciones; track s.id) {<a [href]="'#' + s.id">{{ s.titulo }}</a>}
+    </nav>
+    <button type="button" role="switch" class="switch" [attr.aria-checked]="theme.dark()" (click)="theme.toggle()">
+      Modo oscuro<span class="track" aria-hidden="true"></span>
+    </button>
+  </div>
+</header>
+<main>
+  <app-hero />
+  @for (s of secciones; track s.id) {
+    <section class="row" [id]="s.id">
+      <h2>{{ s.titulo }}</h2>
+      @switch (s.id) {
+        @case ('sobre') {<app-about />}
+        @case ('experiencia') {<app-experience />}
+        @case ('stack') {<app-skills />}
+        @case ('proyectos') {<app-projects />}
+        @case ('educacion') {<app-education />}
+        @case ('contacto') {<app-contact />}
+      }
+    </section>
+  }
+</main>
