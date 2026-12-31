@@ -16,7 +16,7 @@ export interface Proyecto {
 export interface Cv {
   ui: {
     modoOscuro: string; descargarCv: string; contactar: string; fotoDe: string;
-    verDemo: string; verCodigo: string; menu: string; idioma: string; tituloPagina: string;
+    verDemo: string; verCodigo: string; menu: string; idioma: string; marca: string; tituloPagina: string;
   };
   /** El orden de esta lista es el orden de la página y del menú. */
   secciones: { id: SeccionId; titulo: string; visible: boolean }[];

@@ -1,6 +1,6 @@
 <header>
   <div class="bar">
-    <a class="brand" href="#inicio">{{ cv().perfil.nombre }}</a>
+    <a class="brand" href="#inicio">{{ cv().ui.marca }}</a>
     <nav [attr.aria-label]="cv().ui.menu">
       @for (s of secciones(); track s.id) {<a [href]="'#' + s.id">{{ s.titulo }}</a>}
     </nav>

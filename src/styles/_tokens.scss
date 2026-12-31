@@ -1,2 +1,5 @@
-:root { color-scheme:light; --bg:#f7f9fb; --text:#14213d; --muted:#4d5b75; --accent:#1f6fb2; --line:#c9d5e3; }
-:root[data-theme='dark'] { color-scheme:dark; --bg:#0f1a2e; --text:#e6edf5; --muted:#a3b3c9; --accent:#6db3ea; --line:#2b3d5c; }
+// --brand es el color de marca y solo se usa como relleno: es demasiado claro para texto sobre fondo claro.
+// --accent es su versión legible, para enlaces y foco.
+:root { --brand:#95edcf; --on-brand:#1f2426; }
+:root { color-scheme:light; --bg:#f6f7f7; --text:#24292b; --muted:#596164; --accent:#1a6b52; --line:#d3d8d9; }
+:root[data-theme='dark'] { color-scheme:dark; --bg:#1d2022; --text:#e8ebeb; --muted:#a8b0b2; --accent:#95edcf; --line:#3a4043; }
