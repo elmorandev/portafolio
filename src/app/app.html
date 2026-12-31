@@ -1,11 +1,12 @@
 <header>
   <div class="bar">
-    <a class="brand" href="#inicio">{{ nombre }}</a>
-    <nav aria-label="Secciones">
-      @for (s of secciones; track s.id) {<a [href]="'#' + s.id">{{ s.titulo }}</a>}
+    <a class="brand" [href]="ancla('inicio')">{{ cv.perfil.nombre }}</a>
+    <nav [attr.aria-label]="cv.ui.menu">
+      @for (s of secciones; track s.id) {<a [href]="ancla(s.id)">{{ s.titulo }}</a>}
     </nav>
+    <a class="lang" [href]="otroIdioma.url" [attr.hreflang]="otroIdioma.codigo" [attr.lang]="otroIdioma.codigo" [attr.aria-label]="otroIdioma.nombre">{{ otroIdioma.codigo.toUpperCase() }}</a>
     <button type="button" role="switch" class="switch" [attr.aria-checked]="theme.dark()" (click)="theme.toggle()">
-      Modo oscuro<span class="track" aria-hidden="true"></span>
+      {{ cv.ui.modoOscuro }}<span class="track" aria-hidden="true"></span>
     </button>
   </div>
 </header>

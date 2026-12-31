@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-import { CV } from '../../data/cv.data';
+import { CV, ancla } from '../../data/cv.data';
 
 @Component({
   selector: 'app-hero',
@@ -11,13 +11,13 @@ import { CV } from '../../data/cv.data';
         <p class="lead">{{ cv.perfil.titular }}</p>
         <p>{{ cv.perfil.propuesta }}</p>
         <p class="links">
-          @if (cv.perfil.cv; as pdf) {<a class="btn" [href]="pdf" download>Descargar CV</a>}
-          <a href="#contacto">Contactar</a>
+          @if (cv.perfil.cv; as pdf) {<a class="btn" [href]="pdf" download>{{ cv.ui.descargarCv }}</a>}
+          <a [href]="ancla('contacto')">{{ cv.ui.contactar }}</a>
         </p>
         <p class="meta">{{ cv.perfil.ubicacion }} · {{ cv.perfil.disponibilidad }}</p>
       </div>
-      <img [src]="cv.perfil.foto" alt="Foto de {{ cv.perfil.nombre }}" width="128" height="128">
+      <img [src]="cv.perfil.foto" alt="{{ cv.ui.fotoDe }} {{ cv.perfil.nombre }}" width="128" height="128">
     </section>
   `,
 })
-export class Hero { readonly cv = CV; }
+export class Hero { readonly cv = CV; readonly ancla = ancla; }

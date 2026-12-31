@@ -1,4 +1,14 @@
 {
+  "ui": {
+    "modoOscuro": "Modo oscuro",
+    "descargarCv": "Descargar CV",
+    "contactar": "Contactar",
+    "fotoDe": "Foto de",
+    "verDemo": "Ver demo",
+    "verCodigo": "Ver código",
+    "menu": "Secciones",
+    "tituloPagina": "Joao Nevárez | Desarrollador Backend .NET en Ecuador"
+  },
   "secciones": [
     { "id": "sobre", "titulo": "Sobre mí", "visible": true },
     { "id": "experiencia", "titulo": "Experiencia", "visible": true },

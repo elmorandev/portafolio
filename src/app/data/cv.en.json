@@ -1,0 +1,99 @@
+{
+  "ui": {
+    "modoOscuro": "Dark mode",
+    "descargarCv": "Download CV",
+    "contactar": "Contact me",
+    "fotoDe": "Photo of",
+    "verDemo": "View demo",
+    "verCodigo": "View code",
+    "menu": "Sections",
+    "tituloPagina": "Joao Nevárez | .NET Backend Developer in Ecuador"
+  },
+  "secciones": [
+    { "id": "sobre", "titulo": "About", "visible": true },
+    { "id": "experiencia", "titulo": "Experience", "visible": true },
+    { "id": "stack", "titulo": "Stack", "visible": true },
+    { "id": "proyectos", "titulo": "Projects", "visible": false },
+    { "id": "educacion", "titulo": "Education", "visible": true },
+    { "id": "contacto", "titulo": "Contact", "visible": true }
+  ],
+  "perfil": {
+    "nombre": "Joao Nevárez",
+    "cargo": ".NET Backend Developer | Software Development Analyst",
+    "titular": "I build and maintain services that keep real operations running.",
+    "propuesta": "APIs, integrations and web applications in .NET, with experience in banking, payment collection and mobile apps.",
+    "ubicacion": "Guayaquil, Ecuador",
+    "disponibilidad": "Available for hybrid or remote work",
+    "foto": "foto-perfil.webp",
+    "cv": "cv-joao-nevarez-en.pdf",
+    "sobreMi": [
+      "I am a computer systems engineer with more than 6 years of experience in enterprise software. I currently work in the banking sector, where I maintain, optimize and deploy .NET services.",
+      "Before that, I built REST APIs for payment collection and transactional services, and published corporate mobile apps on Google Play and the App Store. That background lets me follow a problem from end to end: the SQL query, the API, the deployment and the screen the user sees.",
+      "My strength is hands-on technical work: resolving critical incidents, keeping deployments stable and working closely with cross-functional teams."
+    ]
+  },
+  "experiencia": [
+    {
+      "periodo": "Apr 2026 – present",
+      "cargo": "Software Development Analyst",
+      "empresa": "Financial institution",
+      "logros": [
+        "Maintain, optimize and scale enterprise services in .NET Framework, .NET and Web API.",
+        "Configure environments and deploy web applications on IIS, with a focus on production stability.",
+        "Integrate transactional backend services and apply secure development practices.",
+        "Currently adding Angular and IBM i (AS/400) to my work within the banking ecosystem."
+      ]
+    },
+    {
+      "periodo": "Mar 2024 – Mar 2026",
+      "cargo": "Software Development Analyst",
+      "empresa": "Red de Servicios Facilito S.A.",
+      "logros": [
+        "Built and maintained REST APIs in ASP.NET Core for payment collection and transactional services.",
+        "Optimized financial reporting queries in SQL Server.",
+        "Designed Report Builder reports based on stored procedures."
+      ]
+    },
+    {
+      "periodo": "Mar 2021 – Aug 2023",
+      "cargo": "Programmer",
+      "empresa": "AquaSoft S.A.",
+      "logros": [
+        "Developed enterprise mobile apps with Xamarin Forms for different business models.",
+        "Covered the full cycle: development, testing and publishing on Google Play and the App Store.",
+        "Supported and improved web portals."
+      ]
+    },
+    {
+      "periodo": "Dec 2018 – Aug 2020",
+      "cargo": "Help Desk Technician",
+      "empresa": "PanaceaSoft S.A.",
+      "logros": [
+        "Wrote SQL Server queries and designed reports in SAP Crystal Reports.",
+        "Prototyped interfaces in Axure RP."
+      ]
+    }
+  ],
+  "stack": [
+    { "categoria": "Backend", "items": ["C#", ".NET Framework 4.5", ".NET Core 6.0", "ASP.NET Core", "Web API", "REST"] },
+    { "categoria": "Data and reporting", "items": ["SQL Server", "Stored procedures", "Report Builder", "Crystal Reports"] },
+    { "categoria": "Infrastructure", "items": ["IIS 10.0", "Git"] },
+    { "categoria": "Mobile", "items": ["Xamarin Forms"] },
+    { "categoria": "Currently learning", "items": ["Angular", "IBM i (AS/400)"] }
+  ],
+  "proyectos": [],
+  "educacion": [
+    { "titulo": "Computer Systems Engineering degree", "centro": "Universidad de Guayaquil", "fecha": "2024" }
+  ],
+  "idiomas": [
+    { "idioma": "Spanish", "nivel": "native" },
+    { "idioma": "English", "nivel": "intermediate (technical reading, documentation and professional communication)" }
+  ],
+  "contacto": {
+    "titular": "Looking for a .NET developer for systems that cannot fail?",
+    "texto": "I am open to hybrid roles in Guayaquil or remote roles.",
+    "email": "nevarez.joao@gmail.com",
+    "linkedin": "https://linkedin.com/in/joao-nevarez/",
+    "github": "https://github.com/elmorandev"
+  }
+}

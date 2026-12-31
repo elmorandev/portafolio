@@ -22,7 +22,7 @@ header { position:sticky; top:0; z-index:1; background:var(--bg); border-bottom:
 .bar a:hover { color:var(--accent); }
 .brand { font-weight:600; }
 nav { display:flex; flex-wrap:wrap; gap:.25rem 1.1rem; margin-left:auto; }
-.bar nav a { color:var(--muted); font-size:.95rem; }
+.bar nav a, .bar .lang { color:var(--muted); font-size:.95rem; }
 
 // Interruptor de tema
 .switch { display:inline-flex; align-items:center; gap:.5rem; min-height:1.75rem; padding:0; border:0; background:none; color:var(--muted); font:inherit; font-size:.95rem; cursor:pointer; }
@@ -55,7 +55,8 @@ nav { display:flex; flex-wrap:wrap; gap:.25rem 1.1rem; margin-left:auto; }
 
 @media (max-width:48rem) {
   html { scroll-padding-top:6rem; }
-  .bar { justify-content:space-between; }
+  .bar { gap:.25rem .6rem; }
+  .brand { margin-right:auto; }
   nav { order:1; width:100%; margin:0; gap:.25rem .9rem; }
   .bar nav a { font-size:.9rem; }
   .hero { flex-direction:column-reverse; gap:1.5rem; padding:2.5rem 0; }

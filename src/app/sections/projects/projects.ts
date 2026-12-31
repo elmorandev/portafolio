@@ -11,8 +11,8 @@ import { CV } from '../../data/cv.data';
       <p>{{ p.resultado }}</p>
       <p><small>{{ p.stack.join(', ') }}</small></p>
       <p class="links">
-        @if (p.demo; as url) {<a [href]="url" target="_blank" rel="noopener">Ver demo</a>}
-        @if (p.repo; as url) {<a [href]="url" target="_blank" rel="noopener">Ver código</a>}
+        @if (p.demo; as url) {<a [href]="url" target="_blank" rel="noopener">{{ cv.ui.verDemo }}</a>}
+        @if (p.repo; as url) {<a [href]="url" target="_blank" rel="noopener">{{ cv.ui.verCodigo }}</a>}
       </p>
     }
   `,
