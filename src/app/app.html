@@ -1,18 +1,21 @@
 <header>
   <div class="bar">
-    <a class="brand" [href]="ancla('inicio')">{{ cv.perfil.nombre }}</a>
-    <nav [attr.aria-label]="cv.ui.menu">
-      @for (s of secciones; track s.id) {<a [href]="ancla(s.id)">{{ s.titulo }}</a>}
+    <a class="brand" href="#inicio">{{ cv().perfil.nombre }}</a>
+    <nav [attr.aria-label]="cv().ui.menu">
+      @for (s of secciones(); track s.id) {<a [href]="'#' + s.id">{{ s.titulo }}</a>}
     </nav>
-    <a class="lang" [href]="otroIdioma.url" [attr.hreflang]="otroIdioma.codigo" [attr.lang]="otroIdioma.codigo" [attr.aria-label]="otroIdioma.nombre">{{ otroIdioma.codigo.toUpperCase() }}</a>
+    <div class="lang" role="group" [attr.aria-label]="cv().ui.idioma">
+      <button type="button" lang="es" aria-label="Español (ES)" [attr.aria-pressed]="language.idioma() === 'es'" (click)="language.set('es')">ES</button>
+      <button type="button" lang="en" aria-label="English (EN)" [attr.aria-pressed]="language.idioma() === 'en'" (click)="language.set('en')">EN</button>
+    </div>
     <button type="button" role="switch" class="switch" [attr.aria-checked]="theme.dark()" (click)="theme.toggle()">
-      {{ cv.ui.modoOscuro }}<span class="track" aria-hidden="true"></span>
+      {{ cv().ui.modoOscuro }}<span class="track" aria-hidden="true"></span>
     </button>
   </div>
 </header>
 <main>
   <app-hero />
-  @for (s of secciones; track s.id) {
+  @for (s of secciones(); track s.id) {
     <section class="row" [id]="s.id">
       <h2>{{ s.titulo }}</h2>
       @switch (s.id) {

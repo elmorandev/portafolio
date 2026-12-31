@@ -1,6 +1,6 @@
 import { Component, inject } from '@angular/core';
+import { LanguageService } from './core/language.service';
 import { ThemeService } from './core/theme.service';
-import { CV, IDIOMA, SECCIONES, ancla } from './data/cv.data';
 import { Hero } from './sections/hero/hero';
 import { About } from './sections/about/about';
 import { Experience } from './sections/experience/experience';
@@ -16,10 +16,7 @@ import { Contact } from './sections/contact/contact';
 })
 export class App {
   readonly theme = inject(ThemeService);
-  readonly secciones = SECCIONES;
-  readonly cv = CV;
-  readonly ancla = ancla;
-  readonly otroIdioma = IDIOMA === 'en'
-    ? { codigo: 'es', nombre: 'Español', url: location.pathname }
-    : { codigo: 'en', nombre: 'English', url: `${location.pathname}?lang=en` };
+  readonly language = inject(LanguageService);
+  readonly cv = this.language.cv;
+  readonly secciones = this.language.secciones;
 }

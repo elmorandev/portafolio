@@ -16,7 +16,7 @@ export interface Proyecto {
 export interface Cv {
   ui: {
     modoOscuro: string; descargarCv: string; contactar: string; fotoDe: string;
-    verDemo: string; verCodigo: string; menu: string; tituloPagina: string;
+    verDemo: string; verCodigo: string; menu: string; idioma: string; tituloPagina: string;
   };
   /** El orden de esta lista es el orden de la página y del menú. */
   secciones: { id: SeccionId; titulo: string; visible: boolean }[];
@@ -32,15 +32,6 @@ export interface Cv {
   contacto: { titular: string; texto: string; email: string; linkedin: string | null; github: string | null };
 }
 
-/** El idioma sale de la URL: `?lang=en` muestra la versión en inglés. */
-export const IDIOMA = new URLSearchParams(location.search).get('lang') === 'en' ? 'en' : 'es';
+export type Idioma = 'es' | 'en';
 
-export const CV: Cv = (IDIOMA === 'en' ? en : es) as Cv;
-
-/** Enlace a una sección que conserva el idioma: con <base href>, un simple "#id" lo perdería. */
-export const ancla = (id: string) => `${location.pathname}${location.search}#${id}`;
-
-/** Secciones que se muestran: visibles y, en el caso de Proyectos, con contenido. */
-export const SECCIONES = CV.secciones.filter(
-  (s) => s.visible && (s.id !== 'proyectos' || CV.proyectos.length > 0),
-);
+export const CONTENIDO: Record<Idioma, Cv> = { es: es as Cv, en: en as Cv };

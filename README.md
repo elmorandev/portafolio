@@ -16,8 +16,8 @@ npm run build   # genera dist/portafolio/browser
 
 | Qué | Dónde |
 |---|---|
-| Textos, experiencia, stack y enlaces | `src/app/data/cv.json` |
-| Orden y visibilidad de las secciones | `secciones` en `cv.json` |
+| Textos, experiencia, stack y enlaces | `src/app/data/cv.json` (español) y `cv.en.json` (inglés) |
+| Orden y visibilidad de las secciones | `secciones` en ambos archivos |
 | Campos de cada proyecto | `Proyecto` en `src/app/data/cv.data.ts` |
 | Título y descripción para buscadores | `src/index.html` |
 | Colores | `src/styles/_tokens.scss` |
