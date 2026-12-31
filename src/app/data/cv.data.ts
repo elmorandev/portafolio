@@ -29,7 +29,7 @@ export interface Cv {
   proyectos: Proyecto[];
   educacion: { titulo: string; centro: string; fecha: string }[];
   idiomas: { idioma: string; nivel: string }[];
-  contacto: { titular: string; texto: string; email: string; linkedin: string | null; github: string | null };
+  contacto: { titular: string; texto: string; email: string; linkedin: string | null };
 }
 
 export type Idioma = 'es' | 'en';

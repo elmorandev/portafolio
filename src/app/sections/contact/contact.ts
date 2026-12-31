@@ -9,7 +9,6 @@ import { LanguageService } from '../../core/language.service';
     <p class="links">
       <a [href]="'mailto:' + cv().contacto.email">{{ cv().contacto.email }}</a>
       @if (cv().contacto.linkedin; as url) {<a [href]="url" target="_blank" rel="noopener">LinkedIn</a>}
-      @if (cv().contacto.github; as url) {<a [href]="url" target="_blank" rel="noopener">GitHub</a>}
     </p>
   `,
 })
